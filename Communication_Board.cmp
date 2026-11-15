@@ -1,0 +1,164 @@
+Component Name : STM32H723ZGT6
+
+Part Count : 4
+
+Part : U?
+     Pins - (Normal) : 0
+          Hidden Pins : 
+
+Part : U?A
+     Pins - (Normal) : 29
+          R\S\T\         25             Input
+          BOOT0          138            Input
+          VDD            17             Power
+          VDD            30             Power
+          VDD            39             Power
+          VDD            52             Power
+          VDD            62             Power
+          VDD            72             Power
+          VDD            84             Power
+          VDD            108            Power
+          VDD            121            Power
+          VDD            131            Power
+          VDD            144            Power
+          VDD33USB       95             Power
+          VDDA           33             Power
+          VBAT           6              Power
+          VREF+          32             Power
+          VSS            16             Power
+          VSS            38             Power
+          VSS            51             Power
+          VSS            61             Power
+          VSS            83             Power
+          VSS            94             Power
+          VSS            107            Power
+          VSS            120            Power
+          VSS            130            Power
+          VSSA           31             Power
+          VCAP           71             Power
+          VCAP           106            Power
+          Hidden Pins : 
+
+Part : U?B
+     Pins - (Normal) : 65
+          PA1            35             I/O
+          PC0            26             I/O
+          PC1            27             I/O
+          PC2 C          28             I/O
+          PC3 C          29             I/O
+          PC4            44             I/O
+          PC5            45             I/O
+          PC6            96             I/O
+          PC7            97             I/O
+          PC8            98             I/O
+          PC9            99             I/O
+          PC10           111            I/O
+          PC11           112            I/O
+          PC12           113            I/O
+          PC13           7              I/O
+          PA0            34             I/O
+          PA2            36             I/O
+          PA3            37             I/O
+          PA4            40             I/O
+          PA5            41             I/O
+          PA6            42             I/O
+          PA7            43             I/O
+          PA8            100            I/O
+          PA9            101            I/O
+          PA10           102            I/O
+          PA11           103            I/O
+          PA12           104            I/O
+          PA13           105            I/O
+          PA14           109            I/O
+          PA15           110            I/O
+          PB0            46             I/O
+          PB1            47             I/O
+          PB2            48             I/O
+          PB3            133            I/O
+          PB4            134            I/O
+          PB5            135            I/O
+          PB6            136            I/O
+          PB7            137            I/O
+          PB8            139            I/O
+          PB9            140            I/O
+          PB10           69             I/O
+          PB11           70             I/O
+          PB12           73             I/O
+          PB13           74             I/O
+          PB14           75             I/O
+          PB15           76             I/O
+          PD0            114            I/O
+          PD1            115            I/O
+          PD2            116            I/O
+          PD3            117            I/O
+          PD4            118            I/O
+          PD5            119            I/O
+          PD6            122            I/O
+          PD7            123            I/O
+          PD8            77             I/O
+          PD9            78             I/O
+          PD10           79             I/O
+          PD11           80             I/O
+          PD12           81             I/O
+          PD13           82             I/O
+          PD14           85             I/O
+          PD15           86             I/O
+          PG9            124            I/O
+          PG10           125            I/O
+          PG11           126            I/O
+          Hidden Pins : 
+
+Part : U?C
+     Pins - (Normal) : 50
+          PE0            141            I/O
+          PE1            142            I/O
+          PE2            1              I/O
+          PE3            2              I/O
+          PE4            3              I/O
+          PE5            4              I/O
+          PE6            5              I/O
+          PE7            58             I/O
+          PE8            59             I/O
+          PE9            60             I/O
+          PE10           63             I/O
+          PE11           64             I/O
+          PE12           65             I/O
+          PE13           66             I/O
+          PE14           67             I/O
+          PE15           68             I/O
+          PF0            10             I/O
+          PF1            11             I/O
+          PF2            12             I/O
+          PF3            13             I/O
+          PF4            14             I/O
+          PF5            15             I/O
+          PF6            18             I/O
+          PF7            19             I/O
+          PF8            20             I/O
+          PF9            21             I/O
+          PF10           22             I/O
+          PF11           49             I/O
+          PF12           50             I/O
+          PF13           53             I/O
+          PF14           54             I/O
+          PF15           55             I/O
+          PDR ON         143            Input
+          PH0-OSC IN     23             I/O
+          PH1-OSC OUT    24             I/O
+          PG0            56             I/O
+          PG1            57             I/O
+          PG2            87             I/O
+          PG3            88             I/O
+          PG4            89             I/O
+          PG5            90             I/O
+          PG6            91             I/O
+          PG7            92             I/O
+          PG8            93             I/O
+          PG12           127            I/O
+          PG13           128            I/O
+          PG14           129            I/O
+          PG15           132            I/O
+          PC14-OSC32 IN  8              I/O
+          PC15-OSC32 OUT 9              I/O
+          Hidden Pins : 
+

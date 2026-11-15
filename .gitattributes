@@ -1,0 +1,9 @@
+# Altium Designer files are binary: no diffs, no line-ending changes
+*.SchDoc binary
+*.PcbDoc binary
+*.SchLib binary
+*.PcbLib binary
+*.IntLib binary
+*.BomDoc binary
+*.Cam binary
+*.PrjPcbVariants binary
